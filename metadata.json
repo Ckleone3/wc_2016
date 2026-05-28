@@ -1,0 +1,6 @@
+{
+  "name": "WC 2026 Predictor",
+  "description": "Predictions, news and AI search for World Cup 2026, featuring Google Grounding Search and voice chat.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
